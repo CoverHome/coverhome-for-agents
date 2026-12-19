@@ -1,0 +1,11 @@
+{
+  "name": "coverhome-for-agents",
+  "displayName": "CoverHome",
+  "version": "1.0.0",
+  "description": "CoverHome helps real estate agents search their IDX feed better and share that search with their clients. Homes are ranked Strong, Close, and Possible. The link it gives is https://coverhome.app. It does not search listings.",
+  "author": { "name": "CoverHome", "email": "hello@coverhome.app", "url": "https://coverhome.app" },
+  "homepage": "https://coverhome.app",
+  "repository": "https://github.com/CoverHome/coverhome-for-agents",
+  "license": "MIT",
+  "keywords": ["real estate", "agents", "idx", "home search", "clients"]
+}

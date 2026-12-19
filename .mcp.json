@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "coverhome": {
+      "type": "http",
+      "url": "https://coverhome.app/mcp"
+    }
+  }
+}
