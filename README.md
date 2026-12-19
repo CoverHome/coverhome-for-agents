@@ -1,5 +1,7 @@
 # CoverHome for agents
 
+CoverHome is a product of ZootPro, Inc.
+
 CoverHome helps real estate agents search their IDX feed more effectively and share ranked results with their clients. Instead of rigid filters that lead to dead ends, CoverHome keeps a buyer's location and budget fixed while ordering homes by their specific priorities. Listings are ranked as Strong, Close, or Possible matches, showing what fits, what is a tradeoff, and what the listing does not say.
 
 ## What this plugin does
