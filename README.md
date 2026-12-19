@@ -18,4 +18,8 @@ It does not search listings, link to a payment page, or access or return any lis
 
 ## Privacy and support
 
-The plugin collects no personal data. Privacy policy: https://coverhome.app/privacy.html. Terms: https://coverhome.app/terms.html. Support: hello@coverhome.app or https://coverhome.app/contact.html.
+The plugin collects no personal data.
+
+- Privacy policy: https://coverhome.app/privacy.html
+- Terms: https://coverhome.app/terms.html
+- Support: hello@coverhome.app or https://coverhome.app/contact.html
